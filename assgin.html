@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIMPLOTEL</title>
+    <style>
+         body{
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to right,#f9f2b5, #f3b7d4);
+            padding-bottom: 100px;  
+            font-family: Arial, Helvetica, sans-serif;
+
+        }
+    
+        .container{
+             background-color: #f06d6d;
+            text-align: center;
+            padding: 15px;
+            }
+    .container a{
+         justify-content: space-evenly;
+         padding: 50px;
+         font-size: 20px;
+         text-decoration: none;
+         color: black;
+         font-weight: 40px;
+         letter-spacing: 0.18em;
+         font-weight: 600;
+         font-family: Georgia, 'Times New Roman', Times, serif;
+    }
+        
+        #img1{
+          height: 20px;
+          width: 30px;
+          
+        }
+
+        .firstpage{
+            display: flex;
+        }
+        .part1 h1{
+            letter-spacing: 0.10em;
+            margin-top: 100px;
+            margin-left: 100px;
+            font-size: 55px;
+            font-family: georgia;
+        }
+        .part1 p{
+             width:80% ;
+             font-size: 18px;
+             line-height: 1.5;
+             max-width: 540px;
+             margin-left: 100px;
+             margin-top: 70px;
+        }
+        #btn{
+            background: #f06d6d;
+            border: none;
+            color: white;
+           margin-left: 100px;
+             margin-top: 40px;
+             padding: 20px 80px; 
+        }
+        #img2{
+            margin-left: 100px;
+            height: 650px;
+            width: 800px;
+           
+        }
+        
+
+             .subdivision{
+            display: flex;
+            gap: 20px;
+           
+        }
+        
+        #division2{
+            height: 250px;
+            width: 400px;
+            background: #f06d6d;
+            position: absolute;
+            top: 900px;
+            left:900px;
+
+        }
+        #division2 p{
+            margin: 20px 20px;
+        }
+        #division2 h1{
+             margin: 20px 20px;
+             font-size: 40px;
+            letter-spacing: 1.9px;
+        }
+        #card1 img{
+            height: 240px;
+            width: 300px;
+             position: absolute;
+            top: 800px;
+            left:80px;
+        }
+
+        #card2 img{
+            height: 240px;
+            width: 300px;
+             position: absolute;
+            top: 1060px;
+            left:80px;
+        }
+        #card3 img{
+            height: 500px;
+            width: 300px;
+            position: absolute;
+            top: 800px;
+            left:400px;
+        }
+       
+         #btn1{
+         background-color: #f06d6d;
+         border: none;
+         margin-left: 40px;
+         font-size: 15px;
+         }
+         #arrow{
+            position: absolute;
+            top: 165px;
+            left: 90px;
+         }
+         .space{
+            color: transparent;
+            border: none;
+           
+            padding: 300px;
+         }
+
+
+
+
+        @media (max-width:768px){
+    .firstpage{
+        flex-direction: column;
+        text-align: center;
+    }
+    .container a{
+         justify-content: space-evenly;
+         padding: 1px;
+         margin-right: -3px;
+         font-size: 20px;
+         text-decoration: none;
+         color: black;
+         font-weight: 40px;
+    }
+
+    .part1 h1,
+    .part1 p,
+    #btn{
+        margin-left: 0;
+    }
+
+    #img2{
+        width: 100%;
+        height: auto;
+    
+    
+    }
+
+    .subdivision{
+        flex-direction: column;
+        align-items: center;
+    }
+     #btn{
+            background: #f06d6d;
+            border: none;
+            color: white;
+           margin-left: 50px;
+             margin-top: 10px;
+             padding: 20px 80px; 
+             
+        }
+
+    #card1 img,
+    #card2 img,
+    #card3 img{
+        position: static;
+        width: 200px;
+        height: 200px;
+        margin-top: 60px;
+       
+    }
+
+    #division2{
+        position: static;
+        width: 90%;
+        height: auto;
+        margin-top: 20px;
+        text-align: center;
+    }
+
+    #division2 h1{
+        font-size: 28px;
+    }
+
+    #arrow{
+        position: static;
+        margin-top: 20px;
+    }
+    #btn1{
+          background: #f06d6d;
+            border: none;
+            color: white;
+            padding: 20px 20px;
+            margin-bottom: -0.4px;
+    }
+}
+.line{
+    background-color: black;
+    height: 5px;
+    width: 100%;
+    margin-top: -5px;
+}
+
+    </style>
+</head>
+<body>
+
+     <div class="container">
+        <a href="">Home</a>
+        <a href="">Order</a>
+        <a href="">Food</a>
+        <a href="">Restaurant</a>
+        <a href="">Testimonials</a>
+        <a href="">Contact Us</a>
+        <img src="menu-bar.png" alt="" id="img1">
+    </div>
+    <div class="firstpage">
+    <div class="part1">
+        <h1>LOREM IPSUM</h1>
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quidem doloremque quis quos tempore sunt quisquam eius pariatur fugiat beatae, provident ad dignissimos tenetur inventore illum, iste ab odio libero error?
+            Eum cum veniam a nostrum delectus ratione necessitatibus ea recusandae neque suscipit nobis nulla tempora tempore facere ipsam reiciendis quod, ducimus aperiam. Dolorem totam a laudantium, vel explicabo laborum omnis?
+        </p>
+        <button type="button" id="btn">Click Me</button>
+    </div>
+
+    <div class="part2">
+        <img src="pexels-robin-stickel-70497.jpg" alt="" id="img2"> 
+    </div>
+ 
+   </div>
+
+   <div class="line">
+
+   </div>
+    <div class="subdivision">
+        <div id="division1">
+            <div id="card1"><img src="pexels-rachel-claire-6752433.jpg" alt=""></div>
+             <div id="card2"><img src="pexels-eva-bronzini-6141651.jpg" alt=""></div>
+             <div id="card3"><img src="pexels-mister-mister-3434523.jpg" alt=""></div>
+            </div>
+
+            <div id="division2">
+                <p>LOREM IPSUM</p>
+                <h1>LOREM IPSUM <BR> SET ADEMIR</h1>
+                    <button type="button" id="btn1">Click</button>
+                    <img src="icons8-arrow-30.png" alt="" id="arrow">
+            </div>
+
+    </div>
+    <div class="space">
+           
+    </div>
+
+    
+</body>
+</html>
